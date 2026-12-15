@@ -19,7 +19,7 @@
 ### Welcome to my [BLOG](https://elucidator.cn/)<img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30px">!
 - 👯 This is James Liao. 
 - 🌱 I am focusing on my research area, looking forward to collaborating on more Related projects and papers.
-- 💬 Ask me about Deep learning, Computer Vision.
+- 💬 Ask me about Deep learning and Audio LLM.
 
 
 ### 🌱 Research area: 
