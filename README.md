@@ -18,13 +18,12 @@
 <!--<img src="https://i.imgur.com/dTYwdG1.gif" alt="Welcome!" width="300"/>-->
 ### Welcome to my [BLOG](https://elucidator.cn/)<img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30px">!
 - 👯 This is James Liao. 
-- 🔭 I am undertaking my graduate studies at the [HKUST](https://hkust.edu.hk/).
 - 🌱 I am focusing on my research area, looking forward to collaborating on more Related projects and papers.
 - 💬 Ask me about Deep learning, Computer Vision.
 
 
 ### 🌱 Research area: 
-- Computer Vision, Multi-modal LLM (es in av-llm), TTS/VC, Computer Graphics, and Medical Image Processing
+- **Text-to-Speech (TTS)**, **AI Agents**, Voice Conversion (VC), Computer Vision, Multimodal LLMs (especially audio-visual LLMs), Computer Graphics, and Medical Image Processing
 <!--### 📫 Repository Status & Language Usage:-->
 <!--### 📫 Language Usage: -->
 <!--![James's GitHub stats](https://github-readme-stats.vercel.app/api?username=jclljc&show_icons=true&theme=radical&count_private=true)-->
